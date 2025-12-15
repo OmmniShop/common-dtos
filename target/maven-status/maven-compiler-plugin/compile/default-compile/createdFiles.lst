@@ -1,0 +1,16 @@
+com\omnishop\common\user\PasswordValidationRequestDTO$PasswordValidationRequestDTOBuilder.class
+com\omnishop\common\user\UserUpdateDTO.class
+com\omnishop\common\auth\LoginRequestDTO$LoginRequestDTOBuilder.class
+com\omnishop\common\user\UserDTO.class
+com\omnishop\common\user\UserCreateDTO.class
+com\omnishop\common\user\UserLoginDTO.class
+com\omnishop\common\user\UserLoginDTO$UserLoginDTOBuilder.class
+com\omnishop\common\user\UpdatePasswordDTO$UpdatePasswordDTOBuilder.class
+com\omnishop\common\user\UserDTO$UserDTOBuilder.class
+com\omnishop\common\user\UserUpdateDTO$UserUpdateDTOBuilder.class
+com\omnishop\common\user\PasswordValidationRequestDTO.class
+com\omnishop\common\auth\LoginResponseDTO$LoginResponseDTOBuilder.class
+com\omnishop\common\user\UpdatePasswordDTO.class
+com\omnishop\common\auth\LoginResponseDTO.class
+com\omnishop\common\user\UserCreateDTO$UserCreateDTOBuilder.class
+com\omnishop\common\auth\LoginRequestDTO.class
