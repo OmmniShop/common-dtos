@@ -23,6 +23,4 @@ public class UserCreateDTO {
 
     private String email;
 
-    private String password;
-
 }

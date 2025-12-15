@@ -1,5 +1,6 @@
 package com.omnishop.common.user;
 
+import com.omnishop.common.role.RoleDTO;
 import lombok.AllArgsConstructor;
 import lombok.Builder;
 import lombok.Data;
@@ -23,7 +24,7 @@ public class UserDTO {
 
     private String cargo;
 
-    private String role;
+    private RoleDTO role;
 
     private String email;
 }
